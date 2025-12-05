@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+numpy
+python-dotenv
+dhanhq
+requests
+pydantic
