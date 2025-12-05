@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+.DS_Store
+node_modules/
+dist/
+build/
+*.db
+*.log
+data/dhan_scrip_master.csv
